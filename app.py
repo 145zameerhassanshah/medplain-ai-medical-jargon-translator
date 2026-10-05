@@ -12,6 +12,8 @@ from prompts import build_system_prompt
 from services.llm_service import translate_clinical_note
 
 
+import utils.transport
+import utils.session
 # ---------------------------------------------------------
 # PAGE CONFIGURATION
 # ---------------------------------------------------------
